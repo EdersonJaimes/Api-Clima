@@ -1,8 +1,16 @@
-import { ReactNode } from "react";
-import styles from './Alert.module.css'
 
-export default function Alert({children} : {children : ReactNode}) {
+
+
+import styles from './Alert.modules.css'
+
+type AlertProps = {
+  message: string
+}
+
+export default function Alert({ message }: AlertProps) {
   return (
-    <div className={styles.alert}>{children}</div>
+    <p className={styles.alert}>
+      {message}
+    </p>
   )
 }

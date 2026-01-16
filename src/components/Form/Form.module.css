@@ -1,12 +1,12 @@
 .form,
-.field {
+.field{
     display: flex;
     flex-direction: column;
     gap: 2rem;
 }
 
 .form input[type="text"],
-.form select {
+.form select{
     padding: 1rem;
     background-color: transparent;
     border: .3rem solid var(--white);
@@ -15,15 +15,16 @@
     font-weight: 400;
     border-radius: 1rem;
 }
-.field ::placeholder {
+
+.field ::placeholder{
     color: var(--white);
 }
 
-.submit {
+.submit{
     background-color: var(--primary);
     border: none;
     color: var(--white);
-    font-weight: 700;
+    font-weight: 700rem;
     font-size: 1.4rem;
     text-transform: uppercase;
     cursor: pointer;

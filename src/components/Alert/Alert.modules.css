@@ -1,0 +1,9 @@
+.alert {
+  background-color: #ffcccc;
+  color: #a00;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
